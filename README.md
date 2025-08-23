@@ -78,7 +78,14 @@ Steps:
    cd a-star-raylib-visualizer
    ```
 2. Restore dependencies and build:
-   dotnet restore
-   dotnet build
+
+```bash
+ dotnet restore
+ dotnet build
+```
+
 3. Run the program:
-   dotnet run
+
+```bash
+ dotnet run
+```
